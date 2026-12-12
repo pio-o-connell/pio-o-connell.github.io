@@ -1,13 +1,17 @@
 # Ignore a specific file
 README-1.md
 jquery-1.11.3.min
-
+bootstrap.css
+bootstrap.js
 
 # Ignore a whole folder
 .vscode/
 old-cvs/
 
 # Common hidden files to ignore
+.env
+.env.*
+client_secret_*.json
 
 # Implementation files to ignore
 /implementations/
