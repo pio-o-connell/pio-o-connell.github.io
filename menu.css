@@ -209,6 +209,13 @@ h6 {
 #education,
 #experience,
 #skillset,
+#software-applications,
+#deferment,
+#blogger-2026,
+#airline2026,
+#app-harmonia,
+#app-geocompare,
+#app-returning-racer,
 #graphic-design,
 #website-design,
 #previous-projects,
@@ -1323,6 +1330,44 @@ h6 {
 #geocompare,
 #returning-racer {
     scroll-margin-top: 60px;
+}
+
+
+/* =========================================================
+   SOFTWARE APPLICATIONS CARDS
+   ========================================================= */
+
+.software-card h4 {
+    margin-top: 0;
+}
+
+.software-card .software-links {
+    margin-bottom: 0;
+}
+
+.software-card .software-links .btn {
+    margin: 0 4px 4px 0;
+}
+
+@media screen and (min-width: 768px) {
+
+    .software-row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .software-row::before,
+    .software-row::after {
+        display: none;
+    }
+
+    .software-row > article {
+        display: flex;
+    }
+
+    .software-row .software-card {
+        flex: 1 1 auto;
+    }
 }
 
 

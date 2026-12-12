@@ -8,3 +8,6 @@ jquery-1.11.3.min
 old-cvs/
 
 # Common hidden files to ignore
+
+# Implementation files to ignore
+/implementations/
