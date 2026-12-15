@@ -1452,6 +1452,9 @@ h6 {
 #mobile-harmonia summary::-webkit-details-marker,
 #mobile-geocompare summary::-webkit-details-marker,
 #mobile-returning-racer summary::-webkit-details-marker,
+#mobile-deferment summary::-webkit-details-marker,
+#mobile-blogger-2026 summary::-webkit-details-marker,
+#mobile-airline2026 summary::-webkit-details-marker,
 #deferment-details summary::-webkit-details-marker,
 #blogger-2026-details summary::-webkit-details-marker,
 #airline2026-details summary::-webkit-details-marker {
@@ -1465,6 +1468,9 @@ h6 {
 #mobile-harmonia .details-arrow,
 #mobile-geocompare .details-arrow,
 #mobile-returning-racer .details-arrow,
+#mobile-deferment .details-arrow,
+#mobile-blogger-2026 .details-arrow,
+#mobile-airline2026 .details-arrow,
 #deferment-details .details-arrow,
 #blogger-2026-details .details-arrow,
 #airline2026-details .details-arrow {
@@ -1480,6 +1486,9 @@ h6 {
 #mobile-harmonia details[open] .details-arrow,
 #mobile-geocompare details[open] .details-arrow,
 #mobile-returning-racer details[open] .details-arrow,
+#mobile-deferment details[open] .details-arrow,
+#mobile-blogger-2026 details[open] .details-arrow,
+#mobile-airline2026 details[open] .details-arrow,
 #deferment-details details[open] .details-arrow,
 #blogger-2026-details details[open] .details-arrow,
 #airline2026-details details[open] .details-arrow {
@@ -1554,6 +1563,7 @@ h6 {
     }
 
     .mobile-project-details > .col-xs-12 {
+        float: none;
         box-sizing: border-box;
         max-width: 100%;
     }
