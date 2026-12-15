@@ -1602,6 +1602,28 @@ h6 {
         max-width: 100%;
     }
 
+    #graphics-mobile > .mobile-portfolio-section:not(:last-child) {
+        position: relative;
+        margin-bottom: 18px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid transparent;
+    }
+
+    #graphics-mobile > .mobile-portfolio-section:not(:last-child)::after {
+        position: absolute;
+        display: block;
+        right: 15px;
+        bottom: 0;
+        left: 15px;
+        height: 0;
+        border-bottom: 1px solid #eee;
+        content: "";
+    }
+
+    #graphics-mobile .mobile-project-details > .col-xs-12:last-child hr {
+        display: none;
+    }
+
     #apple {
         display: flex;
         justify-content: center;
