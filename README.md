@@ -27,11 +27,14 @@ Portfolio
     └── Website Design
         ├── Harmonia
         ├── GeoCompare
-        └── Returning Racer
+        ├── Returning Racer
+        ├── Deferment
+        ├── Blogger-2026
+        └── Airline2026
 ```
 
 - **Software Applications** contains six project cards. Each card has the project's icon, a summary, its technologies, a live application link and a GitHub source link.
-- **Graphic Design** contains Artwork and Website Design. On desktop, each link opens the matching image carousel; on mobile it jumps to the matching image list. Harmonia, GeoCompare and Returning Racer appear under Website Design because that section showcases their website design and visual presentation.
+- **Graphic Design** contains Artwork and Website Design. On desktop and tablet, each Website Design link opens the matching image in the carousel; on mobile it jumps to that project’s expandable screenshot section. The Website Design submenu includes Harmonia, GeoCompare, Returning Racer, Deferment, Blogger-2026 and Airline2026.
 - **Full Project Details** is a separate top-level menu item. It contains a detailed write-up of all six projects, each with an expandable Technical Details section.
 
 ## Technologies
@@ -47,7 +50,8 @@ Portfolio
 - Fully responsive layout (Bootstrap 3 grid)
 - Mobile-friendly navigation
 - Clear CV sections (Experience, Education, Skills, Portfolio, Full Project Details, Contact)
-- Portfolio / project showcase with Image carousels
+- Portfolio / project showcase with image carousels
+- Expandable mobile screenshot sections for Website Design projects
 - Semantic HTML & accessible navigation
 - Google analytics
 
@@ -88,7 +92,7 @@ Each of the six applications has a project card under Portfolio → Software App
 A separate section of the site with a detailed write-up of each of the six projects, in the same order as the Software Applications menu: description, purpose, highlights, expandable Technical Details with grouped technology badges, and live and GitHub links.
 
 ## Responsive Design
-The website uses Bootstrap 3 responsive breakpoints (`xs`, `sm`, `md`, `lg`) to deliver optimised layouts for both desktop and mobile devices. The Software Applications cards sit in three columns from the `sm` breakpoint upwards and stack vertically on mobile. The nested Portfolio menu opens as flyouts on desktop, expands downward on tablet widths where a sideways flyout would overflow, and becomes a tap-to-expand list on mobile.
+The website uses Bootstrap 3 responsive breakpoints (`xs`, `sm`, `md`, `lg`) to deliver optimised layouts for desktop, tablet and mobile devices. The Software Applications cards sit in three columns from the `sm` breakpoint upwards and stack vertically on mobile. Website Design screenshots appear in a carousel on tablet and desktop and in individually expandable project sections on mobile. The nested Portfolio menu opens as flyouts on desktop, expands downward on tablet widths where a sideways flyout would overflow, and becomes a tap-to-expand list on mobile.
 
 ## Project Structure
 
@@ -101,7 +105,7 @@ The website uses Bootstrap 3 responsive breakpoints (`xs`, `sm`, `md`, `lg`) to 
 ├── jquery-1.11.3.min.js
 ├── Images/
 │   ├── software-applications/   (favicons for Deferment, Blogger-2026, Airline2026)
-│   └── previous-projects/       (Harmonia, GeoCompare, Returning Racer images and favicons)
+│   └── previous-projects/       (website screenshots for all six projects)
 └── README.md
 ```
 
