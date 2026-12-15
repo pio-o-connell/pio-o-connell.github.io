@@ -1441,6 +1441,40 @@ h6 {
     }
 }
 
+/* Use subgrid to align corresponding card sections where supported. */
+@supports (grid-template-rows: subgrid) {
+
+    @media screen and (min-width: 768px) {
+
+        .software-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .software-row > article {
+            display: grid;
+            grid-template-rows: subgrid;
+            grid-row: span 7;
+            float: none;
+            width: auto;
+        }
+
+        .software-row .software-card {
+            display: grid;
+            grid-template-rows: subgrid;
+            grid-row: 1 / -1;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .software-row .software-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+        }
+    }
+}
+
 
 /* =========================================================
    TECHNICAL DETAILS ARROW
