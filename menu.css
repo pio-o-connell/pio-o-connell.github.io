@@ -1449,6 +1449,9 @@ h6 {
 #harmonia summary::-webkit-details-marker,
 #geocompare summary::-webkit-details-marker,
 #returning-racer summary::-webkit-details-marker,
+#mobile-harmonia summary::-webkit-details-marker,
+#mobile-geocompare summary::-webkit-details-marker,
+#mobile-returning-racer summary::-webkit-details-marker,
 #deferment-details summary::-webkit-details-marker,
 #blogger-2026-details summary::-webkit-details-marker,
 #airline2026-details summary::-webkit-details-marker {
@@ -1459,6 +1462,9 @@ h6 {
 #harmonia .details-arrow,
 #geocompare .details-arrow,
 #returning-racer .details-arrow,
+#mobile-harmonia .details-arrow,
+#mobile-geocompare .details-arrow,
+#mobile-returning-racer .details-arrow,
 #deferment-details .details-arrow,
 #blogger-2026-details .details-arrow,
 #airline2026-details .details-arrow {
@@ -1471,6 +1477,9 @@ h6 {
 #harmonia details[open] .details-arrow,
 #geocompare details[open] .details-arrow,
 #returning-racer details[open] .details-arrow,
+#mobile-harmonia details[open] .details-arrow,
+#mobile-geocompare details[open] .details-arrow,
+#mobile-returning-racer details[open] .details-arrow,
 #deferment-details details[open] .details-arrow,
 #blogger-2026-details details[open] .details-arrow,
 #airline2026-details details[open] .details-arrow {
@@ -1496,6 +1505,58 @@ h6 {
    ========================================================= */
 
 @media screen and (max-width: 767px) {
+
+    /* Expandable project screenshots in the mobile portfolio list. */
+    .mobile-project-details {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .mobile-project-summary {
+        position: relative;
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 0;
+        min-width: 0;
+        margin: 0 0 12px 8.33333333%;
+        padding: 8px 0;
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    .mobile-project-summary .details-arrow {
+        position: absolute;
+        right: 100%;
+        flex: 0 0 auto;
+    }
+
+    .mobile-project-summary img {
+        flex: 0 0 auto;
+        width: 32px;
+        height: 32px;
+        object-fit: contain;
+        margin-right: 8px;
+    }
+
+    .mobile-project-name {
+        flex: 0 1 auto;
+        min-width: 0;
+        white-space: nowrap;
+        margin-right: 8px;
+    }
+
+    .mobile-project-back-to-top {
+        position: static;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .mobile-project-details > .col-xs-12 {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
 
     #apple {
         display: flex;
