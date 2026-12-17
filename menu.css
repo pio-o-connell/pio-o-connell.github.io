@@ -1118,12 +1118,46 @@ h6 {
 .deferment-icon,
 .blogger-icon,
 .airline-icon {
-    width: 24px;
-    height: 24px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     display: inline-block;
     vertical-align: middle;
     margin-left: 0px;
+}
+
+/* Icon and title share one line, vertically centred */
+#harmonia > header,
+#geocompare > header,
+#returning-racer > header,
+#deferment-details > header,
+#blogger-2026-details > header,
+#airline2026-details > header {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+#harmonia > header h3,
+#geocompare > header h3,
+#returning-racer > header h3,
+#deferment-details > header h3,
+#blogger-2026-details > header h3,
+#airline2026-details > header h3 {
+    margin: 0;
+}
+
+#harmonia > header img,
+#geocompare > header img,
+#returning-racer > header img,
+#deferment-details > header img,
+#blogger-2026-details > header img,
+#airline2026-details > header img {
+    flex: 0 0 auto;
+    margin-right: 8px;
+    /* Lets the icons' opaque white backgrounds blend into the grey section background */
+    mix-blend-mode: multiply;
 }
 
 
@@ -1302,18 +1336,6 @@ h6 {
         padding: 20px;
     }
 
-    .harmonia-icon {
-        content: url("Images/previous-projects/Harmonia/part-two/favicons/android-chrome-192x192.png");
-    }
-
-    .geocompare-icon {
-        content: url("Images/previous-projects/GeoCompare/favicons/android-chrome-192x192.png");
-    }
-
-    .returning-racer-icon {
-        content: url("Images/previous-projects/ReturningRacer/favicons/180x180.png");
-    }
-
     /* =========================================================
        EDUCATION – MOBILE DEGREE BADGES
        ========================================================= */
@@ -1339,50 +1361,6 @@ h6 {
     }
 
 }
-
-/* =========================================================
-   TABLET
-   ========================================================= */
-
-@media screen and (min-width: 768px) and (max-width: 1199px) {
-
-    .harmonia-icon {
-        content: url("Images/previous-projects/Harmonia/part-two/favicons/android-chrome-512x512.png");
-    }
-
-
-    .geocompare-icon {
-        content: url("Images/previous-projects/GeoCompare/favicons/android-chrome-512x512.png");
-    }
-
-    .returning-racer-icon {
-        content: url("Images/previous-projects/ReturningRacer/favicons/180x180.png");
-    }
-
-}
-
-
-/* =========================================================
-   DESKTOP
-   ========================================================= */
-
-@media screen and (min-width: 1200px) {
-
-    .harmonia-icon {
-        content: url("Images/previous-projects/Harmonia/part-two/favicons/android-chrome-512x512.png");
-    }
-
-
-    .geocompare-icon {
-        content: url("Images/previous-projects/GeoCompare/favicons/android-chrome-512x512.png");
-    }
-
-    .returning-racer-icon {
-        content: url("Images/previous-projects/ReturningRacer/favicons/original.png");
-    }
-
-}
-
 
 /* =========================================================
    PREVIOUS PROJECTS ANCHOR OFFSET
