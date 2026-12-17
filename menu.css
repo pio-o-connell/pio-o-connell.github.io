@@ -1564,6 +1564,7 @@ h6 {
         height: 32px;
         object-fit: contain;
         margin-right: 8px;
+        mix-blend-mode: multiply;
     }
 
     .mobile-project-name {
