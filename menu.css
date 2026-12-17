@@ -1407,13 +1407,14 @@ h6 {
     margin-top: 0;
 }
 
-.software-icon {
-    width: 28px;
-    height: 28px;
+.software-icon,
+.website-heading-icon {
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     display: inline-block;
     vertical-align: middle;
-    margin-right: 6px;
+    margin-right: 8px;
 }
 
 .software-card .software-links {
