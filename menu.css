@@ -1156,8 +1156,6 @@ h6 {
 #airline2026-details > header img {
     flex: 0 0 auto;
     margin-right: 8px;
-    /* Lets the icons' opaque white backgrounds blend into the grey section background */
-    mix-blend-mode: multiply;
 }
 
 
@@ -1564,7 +1562,6 @@ h6 {
         height: 32px;
         object-fit: contain;
         margin-right: 8px;
-        mix-blend-mode: multiply;
     }
 
     .mobile-project-name {
