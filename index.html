@@ -68,6 +68,11 @@
 			}
 		} else {
 			x.className = "topnav";
+			document.querySelectorAll(".portfolio-menu, .previous-projects-menu, .submenu-menu").forEach(function (menu) {
+				menu.classList.remove("portfolio-open");
+				menu.classList.remove("previous-projects-open");
+				menu.classList.remove("submenu-open");
+			});
 			if (toggle) {
 				toggle.setAttribute("aria-expanded", "false");
 				toggle.setAttribute("aria-label", "Open main menu");
@@ -91,6 +96,43 @@
 			});
 		}
 
+		function closeDescendants(menu) {
+			menu.querySelectorAll(".submenu-menu").forEach(function (submenu) {
+				submenu.classList.remove("submenu-open");
+			});
+		}
+
+		function setMenuOpen(menu, open) {
+			menu.classList.toggle("submenu-open", open);
+			if (!open) {
+				closeDescendants(menu);
+			}
+		}
+
+		function closeSiblingSubmenus(submenuMenu) {
+			var parent = submenuMenu.parentElement;
+
+			if (!parent) {
+				return;
+			}
+
+			Array.prototype.forEach.call(parent.children, function (child) {
+				if (child.classList && child.classList.contains("submenu-menu") &&
+					child !== submenuMenu) {
+					setMenuOpen(child, false);
+				}
+			});
+		}
+
+		document.querySelectorAll(".submenu-link").forEach(function (link) {
+			link.addEventListener("mouseenter", function () {
+				if (window.matchMedia("(min-width: 768px)").matches) {
+					var submenuMenu = link.closest(".submenu-menu");
+					closeSiblingSubmenus(submenuMenu);
+				}
+			});
+		});
+
 		document.querySelectorAll("#myTopnav a:not(.icon)").forEach(function (link) {
 			link.addEventListener("click", function (event) {
 				var submenuMenu = link.closest(".submenu-menu");
@@ -100,6 +142,9 @@
 					event.preventDefault();
 					portfolioMenu.classList.toggle("portfolio-open");
 					previousProjectsMenu.classList.remove("previous-projects-open");
+					if (!portfolioMenu.classList.contains("portfolio-open")) {
+						closeDescendants(portfolioMenu);
+					}
 					return;
 				}
 
@@ -107,13 +152,19 @@
 					event.preventDefault();
 					previousProjectsMenu.classList.toggle("previous-projects-open");
 					portfolioMenu.classList.remove("portfolio-open");
+					closeDescendants(portfolioMenu);
 					return;
 				}
 
 				if (link.classList.contains("submenu-link")) {
 					if (window.matchMedia("(max-width: 767px)").matches) {
 						event.preventDefault();
-						submenuMenu.classList.toggle("submenu-open");
+						var isOpening = !submenuMenu.classList.contains("submenu-open");
+						closeSiblingSubmenus(submenuMenu);
+						submenuMenu.classList.toggle("submenu-open", isOpening);
+						if (!isOpening) {
+							closeDescendants(submenuMenu);
+						}
 					}
 					return;
 				}

@@ -94,7 +94,10 @@ h6 {
     left: 0;
     min-width: 180px;
     background-color: #4CAF50;
+    background-image: none;
+    background-clip: border-box;
     z-index: 1001;
+    isolation: isolate;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
 }
 
@@ -134,8 +137,15 @@ h6 {
     left: 100%;
     min-width: 190px;
     background-color: #4CAF50;
+    background-image: none;
+    background-clip: border-box;
     z-index: 1002;
+    isolation: isolate;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+.submenu-items .submenu-items {
+    z-index: 1003;
 }
 
 .submenu-menu:hover > .submenu-items,
@@ -188,7 +198,10 @@ h6 {
     left: 0;
     min-width: 180px;
     background-color: #4CAF50;
+    background-image: none;
+    background-clip: border-box;
     z-index: 1001;
+    isolation: isolate;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
 }
 
@@ -358,14 +371,18 @@ h6 {
     .topnav.responsive .portfolio-submenu {
         position: static;
         display: none;
+        visibility: hidden;
         width: 100%;
         min-width: 0;
         box-shadow: none;
-        background-color: #3f9b3f;
+        background: #4CAF50;
+        background-clip: border-box;
+        isolation: isolate;
     }
 
     .topnav.responsive .portfolio-menu.portfolio-open .portfolio-submenu {
         display: block;
+        visibility: visible;
     }
 
     .topnav.responsive .portfolio-submenu a {
@@ -388,14 +405,23 @@ h6 {
     .topnav.responsive .submenu-items {
         position: static;
         display: none;
+        visibility: hidden;
         width: 100%;
         min-width: 0;
         box-shadow: none;
-        background-color: #368c36;
+        background: #4CAF50;
+        background-clip: border-box;
+        isolation: isolate;
+    }
+
+    .topnav.responsive .submenu-menu:hover > .submenu-items {
+        display: none;
+        visibility: hidden;
     }
 
     .topnav.responsive .submenu-menu.submenu-open > .submenu-items {
         display: block;
+        visibility: visible;
     }
 
     .topnav.responsive .submenu-items a {
@@ -403,11 +429,15 @@ h6 {
     }
 
     .topnav.responsive .submenu-items .submenu-items {
-        background-color: #2f7a2f;
+        background: #4CAF50;
     }
 
     .topnav.responsive .submenu-items .submenu-items a {
         padding-left: 80px;
+    }
+
+    .topnav.responsive .software-icon[src*="GeoCompare/favicons/"] {
+        filter: drop-shadow(0 0 1px #ffffff);
     }
 
     .topnav .previous-projects-menu {
@@ -430,16 +460,20 @@ h6 {
     .topnav.responsive .previous-projects-submenu {
         position: static;
         display: none;
+        visibility: hidden;
         width: 100%;
         min-width: 0;
         box-shadow: none;
-        background-color: #3f9b3f;
+        background: #4CAF50;
+        background-clip: border-box;
+        isolation: isolate;
     }
 
     .topnav.responsive
     .previous-projects-menu.previous-projects-open
     .previous-projects-submenu {
         display: block;
+        visibility: visible;
     }
 
     .topnav.responsive .previous-projects-submenu a {
